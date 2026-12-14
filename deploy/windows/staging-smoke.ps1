@@ -3,8 +3,8 @@
 # master and the build under test, all on loopback ports, with data in a new folder under
 # C:\Dev\Lore-Fitness-RPG-Data\staging. Lore's Marinara, its data and the real ledger are not touched.
 #
-#   powershell -ExecutionPolicy Bypass -File deploy\windows\staging-smoke.ps1 [-Marinara C:\Dev\Marinara-Fitness-Staging]
-param([string]$Marinara = 'C:\Dev\Marinara-Fitness-Staging')
+#   powershell -ExecutionPolicy Bypass -File deploy\windows\staging-smoke.ps1 [-Marinara C:\Dev\Marinara-Custom]
+param([string]$Marinara = 'C:\Dev\Marinara-Custom')
 . (Join-Path $PSScriptRoot 'common.ps1')
 $node = Get-LfrNode
 $env:PATH = "$(Split-Path $node);$env:PATH"

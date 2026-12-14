@@ -151,6 +151,13 @@ whoever is working there. Its "Den Windows Backup" does not include
   combat and swipe checks, then stops everything. On 2026-11-23 on den-lore:
   combat-preparation 26/26, swipe-persistence 15/15. Lore's Marinara and the
   real ledger were not touched.
+- **Removed 2026-12-14.** `Marinara-Fitness-Staging` is gone;
+  `staging-smoke.ps1` now defaults `-Marinara` to `C:\Dev\Marinara-Custom`,
+  fast-forwarded to `local/cartesia-2.4.6` (`38b3d3eaa`) and rebuilt. The
+  `Marinara-GroupTurns` and `Marinara-GroupTurns-i18n` worktrees went too; their
+  10 uncommitted translations were committed as `4ff79ff16` on
+  `codex/group-turn-clarity-i18n` and pushed to the fork. The machine-local map
+  is `C:\dev\MARINARA-INSTALLS.md` on den-lore.
 
 Default recorded: **Lore's running Marinara is switched at the release, not
 now.** Lore tests only the complete experience, and stage 4 (phone and watch)

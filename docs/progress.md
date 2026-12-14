@@ -510,3 +510,21 @@ succeeded with the new paths (see the runbook).
 
 Patch reports the razr and Watch 3 are connected to den-lore with USB debugging
 likely on, so stage 4 can start on the devices.
+
+### 2026-12-14 — Marinara worktrees consolidated (DeepSeek Harness `lead`)
+
+At Patch's request. `Marinara-Custom` was fast-forwarded from `custom/agent-turn`
+(`3050e9a40`) to the deployed commit `38b3d3eaa`, rebuilt with the pinned pnpm
+10.34.5 under Node 25.9.0, and is now at the same commit as `Marinara-Engine`
+(both pushed to the fork). Removed the `Marinara-Fitness-Staging`,
+`Marinara-GroupTurns` and `Marinara-GroupTurns-i18n` worktrees: every commit
+they held was already in `local/cartesia-2.4.6`. The 10 uncommitted
+`group-chats.md` translations were committed as `4ff79ff16` on
+`codex/group-turn-clarity-i18n` and pushed to the fork.
+`deploy/windows/staging-smoke.ps1` now defaults `-Marinara` to
+`C:\Dev\Marinara-Custom`.
+
+Validation: `staging-smoke.ps1` on den-lore against the rebuilt Custom:
+combat-preparation 26/26, swipe-persistence 15/15, staging data
+`C:\Dev\Lore-Fitness-RPG-Data\staging\20261214-044044`. Lore's Marinara and the
+real ledger were not touched.
